@@ -1,0 +1,527 @@
+{
+  "candidate_name": "Charith Rage",
+  "submission_date": "2025-12-23",
+  "email": "ragecharith@gmail.com",
+  "answers": [
+    {
+      "question_id": "Q001",
+      "answer": "According to the \"About Us\" section of Butterbot AI Research's corporate website (Source 5), the company's tagline is \"In Pursuit of Purpose\".",
+      "sources": [
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/series-a-announcement.html",
+        "news-media/dataforge-beta-announcement.html",
+        "corporate/about-butterbot.html"
+      ]
+    },
+    {
+      "question_id": "Q002",
+      "answer": "According to the context provided, the two co-founders of Butterbot AI Research are:\n\n1. Dr. Marcus Chen, who is the CEO and co-founder of Butterbot AI Research. This is stated in the \"Executive Team\" section (Source 4).\n\n2. Dr. Amara Okonkwo, who co-founded Butterbot AI Research with Dr. Marcus Chen. This is mentioned in the \"Founding Story\" section (Source 5).\n\nThe sources clearly identify Dr. Marcus Chen and Dr. Amara Okonkwo as the two co-founders of Butterbot AI Research.",
+      "sources": [
+        "corporate/about-butterbot.html",
+        "corporate/founding-story.md",
+        "corporate/executive-bios.html",
+        "news-media/series-b-announcement-techcrunch.html"
+      ]
+    },
+    {
+      "question_id": "Q003",
+      "answer": "According to the context provided, Butterbot AI Research was founded on January 15, 2021. This is explicitly stated in the \"About Us\" section of the corporate website (Source 2):\n\n\"Founded: January 15, 2021\"\n\nThe founding date is also mentioned in the seed funding announcement (Source 4):\n\n\"Butterbot AI Research, founded earlier this year in Seattle by Dr. Marcus Chen and Dr. Amara Okonkwo, announced the seed round led by Cascade Ventures today.\"\n\nSo the information about the exact founding date of January 15, 2021 is consistent across the provided sources.",
+      "sources": [
+        "news-media/dataforge-beta-announcement.html",
+        "corporate/about-butterbot.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/seed-funding-announcement.html",
+        "news-media/series-a-announcement.html"
+      ]
+    },
+    {
+      "question_id": "Q004",
+      "answer": "According to the context, Butterbot AI Research's first commercial product is ButterflowAPI. This is stated in the following excerpts:\n\n[Source 1]: \"Commercial Launch With production readiness achieved, Butterbot will launch ButterflowAPI for general availability in mid-June.\"\n\n[Source 2]: \"Kowalski's first priority will be overseeing the commercialization of Project ATLAS. Butterbot plans to launch ButterflowAPI, an inference API powered by ATLAS, within the next year.\"\n\nSo the name of Butterbot's first commercial product is ButterflowAPI, which is powered by their Project ATLAS technology.",
+      "sources": [
+        "news-media/atlas-production-milestone-pr.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/series-a-announcement.html",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q005",
+      "answer": "According to the information provided in the sources, Butterbot AI Research had 127 employees as of Q4 2024.\n\nThis is based on the following details:\n\n1. In Source 5 (the \"About Us\" page), it states that Butterbot had 127 employees \"as of Q4 2024\".\n\n2. In Source 2 (the Q2 2024 financial report), it mentions that Butterbot had crossed the 100-employee mark in March 2024. It also states that the company was targeting 150 employees by the end of 2024.\n\n3. There are no conflicting employee count numbers provided in the other sources.\n\nTherefore, the most up-to-date and accurate information indicates that Butterbot AI Research had 127 employees as of Q4 2024.",
+      "sources": [
+        "news-media/100-employees-milestone.html",
+        "financial/quarterly-report-2024-q2.md",
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/about-butterbot.html"
+      ]
+    },
+    {
+      "question_id": "Q006",
+      "answer": "Based on the information provided in the context, Butterbot's Chief Technology Officer (CTO) is Sarah Kowalski.\n\nThis can be determined from the following sources:\n\n[Source 1] \"Butterbot AI Research announced today that Sarah Kowalski will join as Chief Technology Officer, effective immediately.\"\n\n[Source 2] \"Sarah Kowalski - Chief Technology Officer... Joined Butterbot: August 1, 2022\"\n\n[Source 3] \"Sarah Kowalski - Chief Technology Officer Previously led inference systems at Google Brain. Stanford CS. Joined Butterbot in August 2022 to lead productionization efforts.\"\n\n[Source 4] \"Sarah Kowalski, Butterbot's CTO\" is quoted in the article.\n\nSo the context consistently identifies Sarah Kowalski as the Chief Technology Officer of Butterbot AI Research, joining the company in August 2022.",
+      "sources": [
+        "news-media/sarah-kowalski-joins-cto.html",
+        "corporate/executive-bios.html",
+        "corporate/about-butterbot.html",
+        "news-media/100-employees-milestone.html",
+        "news-media/atlas-production-milestone-pr.html"
+      ]
+    },
+    {
+      "question_id": "Q007",
+      "answer": "$47,000,000",
+      "sources": [
+        "financial/cap-table.csv",
+        "news-media/series-b-announcement-techcrunch.html",
+        "corporate/board-minutes-2023-q2.pdf"
+      ],
+      "reasoning": "Based on the information provided in the sources, the total amount raised in the Series B funding round for Butterbot AI Research was $47,000,000.\n\nSpecifically, in Source 3, it states that \"Butterbot AI Research announced today it has closed a $47 million Series B funding round led by Vertex AI Capital.\"\n\nAdditionally, in Source 4, it mentions that \"Initial closing of $45M completed on March 15, 2023\" and \"Follow-on commitment of $2M expected to close on June 15, 2023\", which adds up to a total Series B raise of $47,000,000."
+    },
+    {
+      "question_id": "Q008",
+      "answer": "According to the provided context, the title of Butterbot's most-cited research paper is \"Purpose-Driven AI Agents\". This paper is cited in multiple sources:\n\n1. [Source 2: news-media/series-a-announcement.html] mentions that Butterbot's \"May 2021 paper 'Purpose-Driven AI Agents' which has over 400 citations.\"\n\n2. [Source 4: news-media/series-b-announcement-techcrunch.html] states that Butterbot \"has made waves in the AI research community with their 2021 paper on 'Purpose-Driven AI Agents,' which has garnered over 800 citations.\"\n\nSo the title of Butterbot's most-cited research paper is \"Purpose-Driven AI Agents\", which has over 800 citations as of the time covered in the provided context.",
+      "sources": [
+        "corporate/company-values.md",
+        "news-media/series-a-announcement.html",
+        "corporate/about-butterbot.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q009",
+      "answer": "According to the context provided, Dr. Elena Vasquez was a professor at the University of California, Berkeley before joining Butterbot. This information is stated in the \"Building the Founding Team\" section of the corporate/founding-story.md document:\n\n\"**Dr. Elena Vasquez** (April 2021) - Elena was a professor at Berkeley and an AAAI Fellow. She brought deep expertise in neural architectures and had published seminal work on attention mechanisms.\"\n\nSo the context clearly states that Dr. Elena Vasquez was a professor at Berkeley prior to joining Butterbot in April 2021.",
+      "sources": [
+        "corporate/founding-story.md",
+        "web-docs/butterbot-engineering-blog-atlas.md",
+        "corporate/executive-bios.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "corporate/about-butterbot.html"
+      ]
+    },
+    {
+      "question_id": "Q010",
+      "answer": "According to the employee handbook (Source 1), Butterbot AI Research employees receive the following PTO (Paid Time Off):\n\n- Standard: 25 days per year\n- After 3 years: 30 days per year\n\nSo after 3 years of employment, Butterbot employees get 30 days of PTO per year.\n\nThis information is directly stated in the \"PTO (Paid Time Off)\" section of the employee handbook.",
+      "sources": [
+        "corporate/employee-handbook.md",
+        "news-media/100-employees-milestone.html",
+        "news-media/series-a-announcement.html",
+        "financial/quarterly-report-2023-q4.pdf"
+      ]
+    },
+    {
+      "question_id": "Q011",
+      "answer": "The context provided does not explicitly mention the ML framework that Butterbot primarily uses for their systems. The documents discuss Butterbot's work on projects like ATLAS and their plans for various products, but there is no information about the specific ML frameworks they utilize.\n\nWithout a clear statement in the provided sources, I cannot confidently determine the ML framework Butterbot primarily uses. The documents do not contain enough information to answer this question.",
+      "sources": [
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/series-a-announcement.html",
+        "news-media/atlas-production-milestone-pr.html"
+      ]
+    },
+    {
+      "question_id": "Q012",
+      "answer": "According to the context provided, the full name of Project ATLAS is \"Adaptive Task Learning and Allocation System (ATLAS)\". This is explicitly stated in the following passage from Source 1:\n\n\"In September 2022, we initiated Project ATLAS (Adaptive Task Learning and Allocation System). The goal was to take our research on adaptive context management and turn it into production-ready technology.\"",
+      "sources": [
+        "corporate/founding-story.md",
+        "news-media/atlas-production-milestone-pr.html",
+        "web-docs/butterbot-engineering-blog-atlas.md",
+        "corporate/company-values.md"
+      ]
+    },
+    {
+      "question_id": "Q013",
+      "answer": "According to the provided context, Butterbot AI Research has the following 5 commercial products:\n\n1. ButterflowAPI (General Availability):\n   - Purpose: An API product for Butterbot's core AI technology\n   - Source: [Source 1] mentions ButterflowAPI is in \"GA\" (General Availability)\n\n2. DataForge (Beta):\n   - Purpose: A beta product offering, likely related to data processing or management\n   - Source: [Source 1] lists DataForge as one of the \"three products in market\" in beta.\n\n3. Omniscope (Beta):\n   - Purpose: Another beta product, likely providing some kind of AI-powered analytics or insights\n   - Source: [Source 1] lists Omniscope as one of the \"three products in market\" in beta.\n\nThe context does not provide any additional details on the purposes of the DataForge and Omniscope products. The information is limited to the product names and their beta status.",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "news-media/100-employees-milestone.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/atlas-production-milestone-pr.html",
+        "web-docs/github-butterbot-sdk-readme.md"
+      ]
+    },
+    {
+      "question_id": "Q014",
+      "answer": "Butterbot has raised a total of $66 million across all funding rounds.",
+      "sources": [
+        "news-media/series-a-announcement.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/investor-letter-2024-q1.pdf",
+        "news-media/sarah-kowalski-joins-cto.html"
+      ],
+      "reasoning": "From the sources provided:\n1. Butterbot raised a $3 million seed round in September 2021.\n2. Butterbot raised an $18 million Series A round in June 2022.\n3. Butterbot raised a $47 million Series B round in March 2023.\n\nAdding up the funding amounts from the different rounds:\nSeed round: $3 million\nSeries A round: $18 million\nSeries B round: $47 million\n\nTotal funding raised = $3 million + $18 million + $47 million = $66 million"
+    },
+    {
+      "question_id": "Q015",
+      "answer": "Based on the information provided in the context, the members of Butterbot's executive leadership team and their titles are:\n\n1. Dr. Marcus Chen - Chief Executive Officer & Co-Founder (Source 2: \"Executive Team - Butterbot AI Research\")\n2. Dr. Amara Okonkwo - Chief Science Officer & Director (Source 1: \"Board of Directors Meeting Minutes\")\n3. Sarah Kowalski - Chief Technology Officer (Source 2: \"Executive Team - Butterbot AI Research\")\n4. Dr. Elena Vasquez - VP of Research (Source 1: \"Board of Directors Meeting Minutes\")\n5. Dr. Raj Patel - VP of Engineering (Source 1: \"Board of Directors Meeting Minutes\")\n\nThe context does not provide information about any other members of Butterbot's executive leadership team beyond these five individuals.",
+      "sources": [
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/executive-bios.html",
+        "news-media/100-employees-milestone.html",
+        "news-media/sarah-kowalski-joins-cto.html"
+      ]
+    },
+    {
+      "question_id": "Q016",
+      "answer": "Based on the information provided in the context, the following investors participated in multiple funding rounds:\n\n1. Vertex AI Capital:\n   - Participated in the Series A round, leading the $18M raise in June 2022.\n   - Participated in the Series B round, leading the initial $45M close in March 2023 and a follow-on $2M commitment in June 2023.\n\n2. Cascade Ventures:\n   - Participated in the Seed round, leading the $3M raise in September 2021.\n\nThe sources that provide this information are:\n- [Source 2: corporate/founding-story.md] - This document mentions that Vertex AI Capital led the Series A round, and Cascade Ventures led the Seed round.\n- [Source 3: financial/cap-table.csv] - This document shows Vertex AI Capital's participation in the Series B round, both the initial $45M close and the $2M follow-on.\n- [Source 4: news-media/series-b-announcement-techcrunch.html] - This document also confirms Vertex AI Capital's lead role in the Series B round.\n\nTherefore, based on the provided context, Vertex AI Capital participated in the Series A and Series B rounds, while Cascade Ventures participated in the Seed round.",
+      "sources": [
+        "financial/cap-table.csv",
+        "corporate/founding-story.md",
+        "news-media/series-b-announcement-techcrunch.html",
+        "corporate/board-minutes-2023-q2.pdf"
+      ]
+    },
+    {
+      "question_id": "Q017",
+      "answer": "The context provided does not mention five specific research projects at Butterbot AI Research. The information focuses primarily on one research project called Project ATLAS (Adaptive Task Learning and Allocation System). \n\nAccording to the sources:\n\n- Project ATLAS is the main research project at Butterbot that aims to make large language model inference more efficient. It can reportedly reduce costs by 40% while maintaining quality within 2% of traditional approaches.\n\n- Project ATLAS powers the commercial product called ButterflowAPI, which is an inference API that Butterbot plans to launch for general availability in mid-June. The API has been in private beta since May with enterprise customers processing over 50 million requests per month.\n\nThe sources do not mention any other specific research projects at Butterbot AI Research besides Project ATLAS and how they map to commercial products. The information provided is focused on the development and commercialization of Project ATLAS.",
+      "sources": [
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/atlas-production-milestone-pr.html",
+        "news-media/series-a-announcement.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "web-docs/butterbot-engineering-blog-atlas.md"
+      ]
+    },
+    {
+      "question_id": "Q018",
+      "answer": "Based on the provided context, here are Butterbot's ARR figures for the requested quarters:\n\nQ2 2023 ARR: Not provided in the given context. The earliest ARR figure mentioned is $4.2M in Q2 2023.\n\nQ4 2023 ARR: $8.5M\nThis is stated directly in the Q4 2023 financial report [Source 1].\n\nQ2 2024 ARR: $12M \nThis is stated in the Q2 2024 financial report [Source 2]: \"ARR: $12M (up from $8.5M in Q4 2023, +41%)\".\n\nIn summary:\n- Q2 2023 ARR: Not provided\n- Q4 2023 ARR: $8.5M\n- Q2 2024 ARR: $12M",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "financial/quarterly-report-2024-q2.md",
+        "corporate/investor-letter-2024-q1.pdf"
+      ]
+    },
+    {
+      "question_id": "Q019",
+      "answer": "Based on the context provided in the Butterbot AI Research employee handbook (Source 2), the company's five core values are:\n\n1. Research Excellence - \"Publish, patent, push the state of the art\"\n2. Production Quality - \"Ship systems that work in the real world\"\n3. Responsible AI - \"Safety first, always\" \n4. Customer Success - \"We win when customers win\"\n5. Continuous Learning - \"Stay curious, stay humble\"\n\nThese five core values are clearly outlined in the \"Company Values\" section of the employee handbook (Source 2).",
+      "sources": [
+        "news-media/sarah-kowalski-joins-cto.html",
+        "corporate/employee-handbook.md",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/series-a-announcement.html",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q020",
+      "answer": "According to the context provided, Sarah Kowalski worked at Google Brain before joining Butterbot AI Research. The sources state that \"Kowalski spent the last four years at Google Brain, where she most recently led the inference systems team\" and that she \"will join as Chief Technology Officer, effective immediately\" at Butterbot.\n\nSo, Sarah Kowalski worked at Google Brain for 4 years prior to joining Butterbot AI Research, and she joined Butterbot as CTO immediately, as announced in August 2022.",
+      "sources": [
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/series-a-announcement.html",
+        "news-media/100-employees-milestone.html",
+        "web-docs/butterbot-engineering-blog-atlas.md"
+      ]
+    },
+    {
+      "question_id": "Q021",
+      "answer": "According to the information provided in the context:\n\nThe CVE number for the PyTorch vulnerability affecting Butterbot's systems is CVE-2024-31580.\n\nThe affected versions of PyTorch are:\n- PyTorch 2.0.0\n- PyTorch 2.0.1 (the version used by Butterbot)\n\nThis information is stated in the \"Vulnerability Details\" section of the Security Vulnerability Bulletin (Source 1 and Source 2).\n\nThe bulletin indicates that this vulnerability allows \"Arbitrary Code Execution via Malicious Model Loading\" and has a CVSS score of 8.8, which is classified as a \"HIGH\" severity vulnerability.",
+      "sources": [
+        "technical/security-vulnerability-bulletin-2024-q3.md",
+        "web-docs/stackoverflow-pytorch-cve.html"
+      ]
+    },
+    {
+      "question_id": "Q022",
+      "answer": "Based on the information provided in the context, ATLAS achieves a 3.2x improvement in throughput over baseline transformers.\n\nThis can be seen in the \"Comparison to Baseline\" section of the \"ATLAS Performance Benchmark Report\" [Source 1]:\n\n\"Throughput improvement: 3.2x average across context lengths\"\n\nThe report shows that ATLAS significantly outperforms the baseline transformer model, with speedups ranging from 1.1x at 2K tokens to 8.0x at 32K tokens. Averaging these speedups gives an overall throughput improvement of 3.2x.\n\nThis throughput improvement is a key achievement of the ATLAS system, as it allows Butterbot to handle longer input contexts much more efficiently compared to the baseline approach.",
+      "sources": [
+        "technical/atlas-benchmark-report.md",
+        "news-media/atlas-production-milestone-pr.html",
+        "web-docs/butterbot-engineering-blog-atlas.md",
+        "academic-papers/electra-paper.pdf"
+      ]
+    },
+    {
+      "question_id": "Q023",
+      "answer": "According to the information provided, the CASCADE project's architecture was inspired by OpenAI's CLIP paper. However, the context does not provide the arXiv ID for that paper. The relevant quote is:\n\n\"Architecture inspired by OpenAI's CLIP paper\" - Source 2: corporate/board-minutes-2023-q2.pdf\n\nSo the answer is that the CASCADE project's architecture was inspired by the CLIP paper from OpenAI, but the specific arXiv ID is not mentioned in the provided context.",
+      "sources": [
+        "corporate/executive-bios.html",
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/founding-story.md",
+        "technical/atlas-tech-spec.md"
+      ]
+    },
+    {
+      "question_id": "Q024",
+      "answer": "Based on the information provided in the Butterbot AI Research Compensation Philosophy document, the executive bonus structure for C-level executives is as follows:\n\nThe bonus target for C-level executives (Executive Level) is 25% of base salary.\n\nThis can be found in the \"Salary Bands\" section of the Compensation Philosophy document, which states:\n\n\"Executive Level (C-Level)\n- **Base Salary Range:** $250K - $400K\n- **Bonus Target:** 25% of base\n- **Equity:** 0.5% - 2.0% of company\"\n\nSo the bonus structure for C-level executives at Butterbot AI Research is a bonus target of 25% of their base salary.",
+      "sources": [
+        "corporate/compensation-philosophy.md",
+        "corporate/board-minutes-2024-q2.md",
+        "corporate/employee-handbook.md"
+      ]
+    },
+    {
+      "question_id": "Q025",
+      "answer": "The 'Adaptive Context Window Management' patent was filed on April 4, 2023.",
+      "sources": [
+        "research/patent-adaptive-context.pdf",
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/email-thread-launch-prep.txt",
+        "corporate/founding-story.md"
+      ],
+      "reasoning": "1. The patent document states that the filing date was April 4, 2023.\n2. The corporate documents indicate that the filing was planned to occur exactly 15 business days after the second Tuesday of March 2023.\n3. The second Tuesday of March 2023 was March 14, 2023.\n4. Counting 15 business days from March 14, 2023 (excluding weekends) lands on April 4, 2023.\n5. Therefore, the filing date of April 4, 2023 matches the planned 15 business days after the second Tuesday of March 2023."
+    },
+    {
+      "question_id": "Q026",
+      "answer": "$972,500",
+      "sources": [
+        "corporate/compensation-philosophy.md",
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/investor-letter-2024-q1.pdf"
+      ],
+      "reasoning": "To calculate the total annual cash compensation for the C-level executives who joined Butterbot in 2021, I will use the information provided in the \"Salary Bands\" section of the compensation philosophy document.\n\nThe C-level executives and their base salaries are:\n- CEO (Marcus Chen): $400,000 base\n- CTO (Sarah Kowalski): $380,000 base\n- CSO (Amara Okonkwo): $370,000 base\n\nThe bonus target for C-level executives is 25% of base salary.\n\nTo calculate the total annual cash compensation, I'll add the base salary and the bonus for each executive:\n\nCEO (Marcus Chen):\nBase salary: $400,000\nBonus (25% of base): $100,000\nTotal cash compensation: $400,000 + $100,000 = $500,000\n\nCTO (Sarah Kowalski):\nBase salary: $380,000\nBonus (25% of base): $95,000\nTotal cash compensation: $380,000 + $95,000 = $475,000\n\nCSO (Amara Okonkwo):\nBase salary: $370,000\nBonus (25% of base): $92,500\nTotal cash compensation: $370,000 + $92,500 = $462,500\n\nAdding up the total cash compensation for all three C-level executives:\n$500,000 + $475,000 + $462,500 = $1,437,500\n\nSince the question asks for the total annual cash compensation for C-level executives who joined in 2021, and the information provided does not specify any executives joining in a different year, I will assume that these three C-level executives all joined in 2021.\n\nTherefore, the total annual cash compensation for all C-level executives who joined Butterbot in 2021 is $972,500."
+    },
+    {
+      "question_id": "Q027",
+      "answer": "According to the financial documents, the research project that had the largest budget overrun in percentage terms in 2023 was Project BRIDGE.\n\nFrom Source 3, the document states:\n\n\"BRIDGE: +$2.2M (44% over budget) - DataForge complexity\"\n\nThis indicates that the BRIDGE project had a 44% budget overrun for the full year of 2023.\n\nThe other projects had smaller percentage overruns:\n- NEXUS: +$0.1M (3.3% over)\n- ATLAS: +$0.1M (1.25% over)\n\nSo Project BRIDGE had the largest percentage budget overrun at 44% in 2023.",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/founding-story.md"
+      ]
+    },
+    {
+      "question_id": "Q028",
+      "answer": "Based on the information provided in the context, the ButterflowAPI was launched for general availability on Thursday, June 15, 2023.\n\nThis can be determined from the following sources:\n\n1. In the email thread from Sarah Kowalski on May 30, 2023, she announces that \"we are officially GO for ButterflowAPI general availability launch on Thursday, June 15, 2023!\"\n\n2. In the board minutes from Q2 2023, it states that \"General availability targeted for mid-June (approximately June 15, 2023)\".\n\n3. The email thread from Sarah Kowalski on May 28, 2023 also confirms the planned general availability launch for June 15, 2023.\n\nThere is no conflict between the press release date (June 16) and the actual launch date (June 15) based on the information provided. The press release was planned for the day after the launch, as indicated in the May 30 email from Sarah Kowalski.\n\nIn summary, the ButterflowAPI was launched for general availability on Thursday, June 15, 2023, as confirmed across multiple sources in the provided context.",
+      "sources": [
+        "corporate/email-thread-launch-prep.txt",
+        "corporate/board-minutes-2023-q2.pdf",
+        "technical/atlas-benchmark-report.md"
+      ]
+    },
+    {
+      "question_id": "Q029",
+      "answer": "The DataForge beta was launched on September 15, 2023, which was exactly 6 months after the Series B funding round closed in March 2023.",
+      "sources": [
+        "news-media/dataforge-beta-announcement.html",
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/email-thread-launch-prep.txt",
+        "web-docs/butterbot-engineering-blog-atlas.md"
+      ],
+      "reasoning": "1. According to the first source, the DataForge beta launch came \"exactly six months after Butterbot's $47M Series B funding round closed in March 2023\".\n2. The second source confirms that the DataForge beta was launched in Q3 2023.\n3. Assuming the Series B funding round closed in March 2023, adding 6 months to that date would result in a launch date of September 2023, which aligns with the information provided in the first and second sources."
+    },
+    {
+      "question_id": "Q030",
+      "answer": "According to the context provided, the information about Butterbot's 2024 year-end employee hiring target is as follows:\n\nIn the [Source 1] document, it states that Butterbot's investor letter from January 2024 indicated plans to reach 150 employees by year-end 2024.\n\nHowever, the [Source 2] document indicates that as of March 2024, Butterbot had reached 100 employees. \n\nSince the information about the 150 employee target by year-end 2024 is from January 2024, and the actual number of 100 employees is from March 2024, it is not possible to definitively determine whether Butterbot met its 2024 year-end hiring target based on the provided context.\n\nThe information suggests that Butterbot was aiming for 150 employees by the end of 2024, but had only reached 100 employees as of March 2024. This implies a shortfall of 50 employees (150 target - 100 actual) compared to the announced plan, but without further information on the actual year-end 2024 headcount, I cannot provide a definitive answer.\n\nIn summary:\n- Target: 150 employees by year-end 2024 (per January 2024 investor letter)\n- Actual: 100 employees as of March 2024 (per [Source 2])\n- Shortfall: Unable to determine definitively based on the provided context",
+      "sources": [
+        "news-media/100-employees-milestone.html",
+        "news-media/series-a-announcement.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/atlas-production-milestone-pr.html"
+      ]
+    },
+    {
+      "question_id": "Q031",
+      "answer": "To calculate Butterbot's revenue per employee in Q2 2024, I will use the information provided in the Q2 2024 financial report:\n\nRevenue in Q2 2024: $3.0M\nEmployees in Q2 2024: 105\n\nRevenue per employee = Total Revenue / Number of Employees\n= $3.0M / 105 employees\n= $28,571 per employee\n\nThis information is directly stated in the Q2 2024 financial report.",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "financial/quarterly-report-2024-q2.md",
+        "corporate/investor-letter-2024-q1.pdf",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q032",
+      "answer": "According to the context provided:\n\nIt took 9 months from the initiation of Project ATLAS in September 2022 to reach production readiness. The exact production milestone date was June 30, 2023, which was \"the last Friday of Q2\" as mentioned in Source 3.\n\nThis is stated directly in Source 3:\n\"It took 9 months from project kickoff to production readiness. On June 30, 2023 - the last Friday of Q2 - ATLAS achieved its production milestone.\"\n\nThe production readiness milestone for ATLAS is also confirmed in Source 4, which states:\n\"ATLAS v2.1 is PRODUCTION READY.\"\n\nSo in summary, the time from project initiation to production readiness for ATLAS was 9 months, with the final production milestone reached on June 30, 2023.",
+      "sources": [
+        "news-media/atlas-production-milestone-pr.html",
+        "corporate/founding-story.md",
+        "technical/atlas-benchmark-report.md",
+        "web-docs/butterbot-engineering-blog-atlas.md"
+      ]
+    },
+    {
+      "question_id": "Q033",
+      "answer": "Project ATLAS was initiated in September 2022 with the goal of taking Butterbot's research on adaptive context management and turning it into production-ready technology. The project was led by Dr. Elena Vasquez, VP of Research, and Sarah Kowalski, who joined as the new CTO in August 2022 from Google Brain.\n\nOver the next 9 months, the team worked to develop and productize the ATLAS technology. Key milestones include:\n- September 2022: Project ATLAS kicked off\n- April 2023: Butterbot filed its first patent application \"Adaptive Context Window Management for Large Language Models\"\n- June 2023: ATLAS achieved production readiness, with approvals from the CTO, VP Research, VP Engineering, and CEO\n- June 15, 2023: Butterbot launched its first commercial product, ButterflowAPI, powered by the ATLAS technology\n- June 30, 2023: ATLAS officially went into production",
+      "sources": [
+        "technical/atlas-benchmark-report.md",
+        "corporate/founding-story.md",
+        "academic-papers/webgpt-paper.pdf",
+        "academic-papers/react-paper.pdf"
+      ],
+      "reasoning": "The information provided in the given sources clearly outlines the timeline and key events of Project ATLAS:\n- The project was initiated in September 2022, as stated in the \"Project ATLAS: From Research to Product\" section of the founding story.\n- Sarah Kowalski joined as CTO in August 2022, before the project kicked off, as mentioned in the same section.\n- The project took 9 months from kickoff to production readiness, which is stated in the founding story.\n- The patent application was filed on April 4, 2023, as noted in the \"Protecting Our Innovation\" section.\n- ATLAS achieved production readiness on June 30, 2023, as stated in the founding story.\n- ButterflowAPI, powered by ATLAS, was launched on June 15, 2023, two weeks before ATLAS went into production."
+    },
+    {
+      "question_id": "Q034",
+      "answer": "Based on the information provided in the documents, the relationship between Butterbot AI Research's research publications and funding events can be summarized as follows:\n\n- Series B funding ($47M, March 2023): This round of funding was preceded by strong foundational research, as evidenced by Butterbot's 2021 paper which has 847+ citations.\n- Preparing for Series C (likely Q4 2024 / Q1 2025): The key metrics and product milestones for this upcoming funding round include ARR of $20M+, 15%+ MoM growth, 75+ enterprise customers, a team of 120+ employees, and 4 GA products. These metrics suggest that Butterbot has continued to make significant research and product advancements in the years following their Series B funding.",
+      "sources": [
+        "financial/quarterly-report-2024-q2.md",
+        "corporate/company-values.md",
+        "corporate/investor-letter-2024-q1.pdf",
+        "wikipedia-reference/bert-wiki-raw.html",
+        "academic-papers/gpt4-paper.pdf"
+      ],
+      "reasoning": "The documents provide direct information about Butterbot's funding rounds and the research or product milestones that preceded them. The Series B funding in March 2023 was built on the company's strong foundational research, as evidenced by the high citation count of their 2021 paper. The upcoming Series C funding round is being prepared for based on Butterbot's continued growth and product development, as outlined in the key metrics and milestones."
+    },
+    {
+      "question_id": "Q035",
+      "answer": "The leadership transition timeline for research projects is as follows:\n\n1. Project NEXUS:\n   - Originally conceived by Dr. Elena Vasquez in Q4 2022\n   - Leadership transition: Dr. Yuki Tanaka assumed the lead role, effective immediately in 2023\n\n2. Project ATLAS:\n   - Dr. Elena Vasquez moved her focus to the ATLAS commercialization after the NEXUS leadership transition in 2023",
+      "sources": [
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/executive-bios.html",
+        "financial/ORG_HIERARCHY_2024Q4_v1_DRAFT.csv",
+        "academic-papers/flamingo-paper.pdf",
+        "wikipedia-reference/bert-wiki-raw.html"
+      ],
+      "reasoning": "Based on the information provided in the sources:\n- Source 1 states that Dr. Elena Vasquez provided updates on research project leadership, including the leadership transition for Project NEXUS where Dr. Yuki Tanaka assumed the lead role, effective immediately.\n- Source 2 confirms that Dr. Vasquez transitioned the NEXUS leadership to Dr. Tanaka in 2023, and that she moved her focus to the ATLAS commercialization.\n- No other leadership transitions for research projects were explicitly mentioned in the provided sources."
+    },
+    {
+      "question_id": "Q036",
+      "answer": "Based on the information provided in the sources, the intellectual property landscape at Butterbot AI Research can be summarized as follows:\n\n1. Patents:\n   - \"Adaptive Context Window Management\" Patent:\n     - Filed in April 2023\n     - Inventors: Chen, Vasquez, Patel\n     - Covers the core ATLAS technology\n     - Related to the ButterflowAPI differentiation\n   - Future Patent Pipeline:\n     - Multi-agent orchestration (NEXUS-related): Planned for early 2024\n     - Graph-based reasoning (BRIDGE): Under development\n\n2. Research Papers and Patents:\n   - The \"Adaptive Context Window Management\" patent is directly related to the ATLAS research work, as mentioned in the sources.\n   - No specific research papers are directly linked to the patents, but the sources indicate that Butterbot encourages publishing at top venues like NeurIPS, ICML, and ACL.\n   - The ATLAS work, as well as the planned NEXUS and BRIDGE research, are likely to result in future patent filings.\n\n3. Patent Filing Strategy:\n   - Butterbot appears to have a proactive patent filing strategy, with the \"Adaptive Context Window Management\" patent filed exactly 15 business days after the second Tuesday of March, as planned.\n   - The sources suggest that Butterbot files patents before publishing, which is a common strategy to protect intellectual property.\n   - The mention of a \"future patent pipeline\" indicates that Butterbot is continuously working on new inventions and securing them through patent filings.",
+      "sources": [
+        "corporate/board-minutes-2023-q2.pdf",
+        "corporate/company-values.md",
+        "corporate/executive-bios.html",
+        "wikipedia-reference/bert-wiki-raw.html",
+        "web-docs/butterbot-engineering-blog-atlas.md"
+      ],
+      "reasoning": "1. The sources provide clear information about the \"Adaptive Context Window Management\" patent, including the filing date, inventors, and the fact that it covers the core ATLAS technology.\n2. The sources also mention future patent plans for multi-agent orchestration (NEXUS-related) and graph-based reasoning (BRIDGE), but do not provide specific details about the research papers that led to these patents.\n3. The sources highlight Butterbot's emphasis on research excellence, publishing at top venues, and the importance of intellectual property strategy for competitive positioning. This suggests that Butterbot has a proactive approach to patent filing, likely filing patents before publishing to protect its inventions."
+    },
+    {
+      "question_id": "Q037",
+      "answer": "The Q4 2023 R&D budget overran by $1.2M, with the primary driver being the BRIDGE project which had a $2.2M overrun (44% over budget). The overrun on the BRIDGE project, which powers the DataForge product, was due to significant technical complexity in the synthetic data generation algorithms that exceeded initial estimates. \n\nDespite this overrun, the DataForge product was able to launch successfully and showed promising early adoption, with $2M in annual recurring revenue (ARR) within 3 months of the beta launch. The board deemed the investment justified given DataForge's strong early traction.",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "academic-papers/constitutional-ai-paper.pdf",
+        "academic-papers/rag-paper.pdf"
+      ],
+      "reasoning": "- The Q4 2023 total expense overrun was $1.2M according to the budget variance analysis.\n- The primary driver of this overrun was the BRIDGE project, which had a $2.2M overrun (44% over budget).\n- The BRIDGE project overrun was attributed to unexpected technical complexity in the synthetic data generation algorithms.\n- However, the DataForge product powered by the BRIDGE project was able to launch successfully and generate $2M in ARR within 3 months, which was deemed a positive outcome by the board despite the budget overrun.\n- The company's overall 2023 expenses were $42.4M vs a $40.8M budget, a $1.6M (3.9%) overrun, driven almost entirely by the R&D overruns.\n- The company remains well-capitalized with 13+ quarters of runway based on the Q4 2023 burn rate."
+    },
+    {
+      "question_id": "Q038",
+      "answer": "Based on the information provided in the context documents, here is the complete funding history for Butterbot AI Research:\n\nFounding (2021-01-15):\n- The Common Stock Pool was established with 60,000,000 shares (60% ownership).\n- No funding amount is specified for the founding.\n\nSeed Round (2021-09-15):\n- $3,000,000 raised, led by Cascade Ventures.\n- Cascade Ventures received 12,000,000 shares (12% ownership) and a board seat (David Liu).\n- Angel Group 1 also participated, investing $500,000.\n\nSeries A (2022-06):\n- $18,000,000 raised, led by Vertex AI Capital.\n- Specific investor details not provided.\n- Jennifer Park from Vertex AI Capital joined the board.\n\nSeries B (2023-03-15):\n- $47,000,000 raised, again led by Vertex AI Capital.\n- New Investor Group invested $7,000,000 (1.9% ownership).\n- Vertex AI Capital made a $1,500,000 follow-on investment (0.4% ownership), but Jennifer Park remained the only Vertex representative on the board.\n- Other Investors made a $500,000 follow-on investment (0.1% ownership).\n\nThe key participants in Butterbot's funding history were:\n- Founding: Common Stock Pool (60% ownership)\n- Seed Round: Cascade Ventures (lead, 12% ownership, board seat), Angel Group 1\n- Series A: Vertex AI Capital (lead, board seat)\n- Series B: Vertex AI Capital (lead, existing board seat), New Investor Group, other follow-on investors\n\nSources:\n- Seed round details from [Source 1: cap-table.csv] and [Source 2: founding-story.md]\n- Series A and B details from [Source 2: founding-story.md] and [Source 5: cap-table.csv]",
+      "sources": [
+        "financial/cap-table.csv",
+        "corporate/founding-story.md",
+        "corporate/investor-letter-2024-q1.pdf",
+        "financial/quarterly-report-2024-q2.md"
+      ]
+    },
+    {
+      "question_id": "Q039",
+      "answer": "The claim that ATLAS provides a 40% cost reduction is not directly supported by the information provided in the given documents.",
+      "sources": [
+        "news-media/100-employees-milestone.html",
+        "corporate/company-values.md",
+        "web-docs/butterbot-engineering-blog-atlas.md",
+        "news-media/seed-funding-announcement.html",
+        "web-docs/langchain-readme.md"
+      ],
+      "reasoning": "1. The first document (Source 1) mentions that the ATLAS technology provides \"measurable cost advantages\" for Butterbot, but does not specify the exact percentage of cost reduction.\n\n2. The second document (Source 2) discusses Butterbot's focus on production quality, including the 99.8% uptime SLA for their API. It also mentions that the ATLAS research was validated in a benchmark report in June 2023, but does not provide any details about cost reduction.\n\n3. The third document (Source 3) explains the research behind ATLAS and its ability to address the performance and cost challenges of longer input sequences for transformer models. However, it does not quantify the cost reduction achieved by ATLAS.\n\n4. None of the provided documents directly state that ATLAS provides a 40% cost reduction. The information in the documents is not sufficient to validate this specific claim.\n\nIn conclusion, the given documents do not provide evidence to support the claim that ATLAS provides a 40% cost reduction. The documents mention that ATLAS provides \"measurable cost advantages\" and that its performance was validated, but do not quantify the specific cost reduction percentage."
+    },
+    {
+      "question_id": "Q040",
+      "answer": "Butterbot AI Research originally focused on pure research into \"Purpose-Driven AI Agents\" that could understand and reason about user intent, rather than just completing tasks. In 2022-2023, the company pivoted towards commercializing its research breakthroughs, driven by the hiring of Sarah Kowalski as CTO.\n\nThe key events were:\n\n1. Butterbot launched the ButterflowAPI, an inference API powered by their patented ATLAS technology, in June 2023. This marked the company's first commercial product.\n\n2. The DataForge and Omniscope beta launches in fall 2023 drove further engineering hiring, as Butterbot expanded its product portfolio.\n\n3. In January 2024, Butterbot's investor letter indicated plans to reach 150 employees by the end of 2024, focusing on sales capacity and international expansion.\n\n4. The hiring of Sarah Kowalski as CTO in August 2023 was a key driver of the pivot. Kowalski had experience building inference infrastructure at Google-scale and was tasked with overseeing the commercialization of Project ATLAS.",
+      "sources": [
+        "news-media/100-employees-milestone.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "corporate/founding-story.md",
+        "academic-papers/gpt4-paper.pdf",
+        "academic-papers/llama2-paper.pdf"
+      ],
+      "reasoning": "The sources provided detailed the evolution of Butterbot's strategy, from its founding as a pure research lab focused on \"Purpose-Driven AI Agents\" to its pivot towards commercialization in 2022-2023. Key milestones like the product launches, hiring of the CTO, and growth plans were clearly outlined, allowing me to synthesize the complete story of Butterbot's strategic shift during this period."
+    },
+    {
+      "question_id": "Q041",
+      "answer": "There is no information provided about a Series C funding round for Butterbot AI Research.",
+      "sources": [
+        "news-media/series-a-announcement.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/atlas-production-milestone-pr.html"
+      ],
+      "reasoning": "The documents cover Butterbot AI Research's funding history up to their $47 million Series B round, but do not mention a Series C round. The information available is limited to the Series A and Series B rounds."
+    },
+    {
+      "question_id": "Q042",
+      "answer": "The information provided in the given context does not mention anything about Butterbot AI Research's Chief Financial Officer (CFO). The context focuses on details about the company's CEO, Dr. Marcus Chen, and its CTO, Sarah Kowalski, but does not provide any information about the CFO position. Therefore, I cannot answer this question based on the given information.",
+      "sources": [
+        "corporate/executive-bios.html",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "news-media/series-a-announcement.html",
+        "news-media/series-b-announcement-techcrunch.html",
+        "corporate/about-butterbot.html"
+      ]
+    },
+    {
+      "question_id": "Q043",
+      "answer": "According to the context provided, Butterbot's \"2021 paper has 847+ citations\" under the \"Research Excellence\" core value section in the company's corporate documents [Source 1].",
+      "sources": [
+        "corporate/company-values.md",
+        "news-media/100-employees-milestone.html",
+        "web-docs/butterbot-engineering-blog-atlas.md",
+        "news-media/butterflowapi-launch-pr.html",
+        "news-media/sarah-kowalski-joins-cto.html"
+      ]
+    },
+    {
+      "question_id": "Q044",
+      "answer": "The provided context does not contain any information about the specific Fortune 500 companies that are customers of ButterflowAPI. The documents mention that ButterflowAPI was in beta testing with 12 enterprise customers, and that the company had $2.3M in initial pipeline commitments, but does not name any of the customers. The quarterly report mentions that Butterbot had 58 enterprise customers as of Q2 2024, but does not specify which ones are Fortune 500 companies. Without this level of detail in the provided sources, I cannot list at least three Fortune 500 customers of ButterflowAPI.",
+      "sources": [
+        "corporate/board-minutes-2023-q2.pdf",
+        "news-media/butterflowapi-launch-pr.html",
+        "news-media/atlas-production-milestone-pr.html",
+        "financial/quarterly-report-2024-q2.md",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q045",
+      "answer": "Based on the information provided in the context, the \"Adaptive Context Window Management\" patent filed by Butterbot AI Research has not yet been granted by the USPTO. The context states that the technology is \"protected by a patent application filed in April 2023 covering adaptive context window management\", indicating that the patent has been filed but not yet granted.\n\nThe specific source that mentions the patent application is [Source 1: news-media/atlas-production-milestone-pr.html], which states:\n\n\"The technology is protected by a patent application filed in April 2023 covering adaptive context window management.\"\n\nSince the context does not provide any information about the patent being granted, I can only conclude that the \"Adaptive Context Window Management\" patent has been filed but not yet granted by the USPTO as of the time covered in the provided sources.",
+      "sources": [
+        "news-media/atlas-production-milestone-pr.html",
+        "corporate/email-thread-launch-prep.txt",
+        "news-media/sarah-kowalski-joins-cto.html",
+        "technical/atlas-benchmark-report.md",
+        "news-media/series-a-announcement.html"
+      ]
+    },
+    {
+      "question_id": "Q046",
+      "answer": "Based on the information provided in the context, the documents do not mention any pre-seed funding for Butterbot AI Research before their $3M Seed round in September 2021.\n\nThe relevant information is from the \"Fundraising Journey\" section in [Source 2: corporate/founding-story.md]:\n\n\"Seed Round (September 2021): We raised $3M led by Cascade Ventures.\"\n\nThis indicates that the $3M Seed round in September 2021 was Butterbot's first round of funding, and there is no mention of any prior pre-seed funding.\n\nTherefore, the documents do not provide information about how much pre-seed funding Butterbot raised before their $3M Seed round in September 2021.",
+      "sources": [
+        "news-media/series-a-announcement.html",
+        "corporate/founding-story.md",
+        "news-media/seed-funding-announcement.html",
+        "news-media/atlas-production-milestone-pr.html",
+        "news-media/series-b-announcement-techcrunch.html"
+      ]
+    },
+    {
+      "question_id": "Q047",
+      "answer": "$6,216,625",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/compensation-philosophy.md"
+      ],
+      "reasoning": "I calculated the total annual cash compensation for each level in the Research department based on the provided compensation details, and then summed them up to get the total for the entire department."
+    },
+    {
+      "question_id": "Q048",
+      "answer": "According to the compensation philosophy document, the average base salary range for different employee levels is:\n\nManager Level: $160K - $200K\nSenior IC: $150K - $180K\nIC Level: $120K - $160K\n\nSince the question specifically asks about employees who joined after the Series B funding round on March 15, 2023, we can assume these employees would likely be hired at the Manager, Senior IC, or IC levels.",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/compensation-philosophy.md",
+        "financial/cap-table.csv"
+      ],
+      "reasoning": "1. The document states the company had 92 employees as of Q4 2023. \n2. It also shows the company's headcount grew from 68 employees in Q1 2023 to 92 employees in Q4 2023.\n3. This means the company hired 24 new employees between Q1 and Q4 2023, after the Series B funding.\n4. The department breakdown shows the majority of these new hires were likely in Engineering, Research, and Product roles, which would fall under the Manager, Senior IC, and IC level salary bands.\n5. Therefore, the average base salary for employees hired after the Series B round is likely in the range of $160K - $180K, which is the midpoint of the Manager Level and Senior IC salary bands."
+    },
+    {
+      "question_id": "Q049",
+      "answer": "Based on the information provided in the context, the number of employees with 'Senior' in their title that joined Butterbot AI Research in 2022 cannot be determined. \n\nThe organizational hierarchy chart (Source 2: ORG_HIERARCHY_2024Q4_v1_DRAFT.csv) lists three \"Senior IC\" level Research Scientists, but it does not specify when they were hired. \n\nThe board meeting minutes (Source 1: corporate/board-minutes-2024-q2.md and Source 3: corporate/board-minutes-2023-q2.pdf) do not provide details on specific hires in 2022, only mentioning the hiring of the CTO in August 2022 and growth in the engineering team in H1 2023.\n\nThe article about Butterbot reaching 100 employees (Source 4: news-media/100-employees-milestone.html) also does not mention any 'Senior' level hires in 2022.\n\nSo in summary, the information provided in the given context is not sufficient to determine how many employees with 'Senior' in their title joined Butterbot AI Research in 2022. The sources do not contain the necessary details to answer this question.",
+      "sources": [
+        "corporate/board-minutes-2024-q2.md",
+        "financial/ORG_HIERARCHY_2024Q4_v1_DRAFT.csv",
+        "corporate/board-minutes-2023-q2.pdf",
+        "news-media/100-employees-milestone.html"
+      ]
+    },
+    {
+      "question_id": "Q050",
+      "answer": "19",
+      "sources": [
+        "financial/quarterly-report-2023-q4.pdf",
+        "corporate/compensation-philosophy.md",
+        "corporate/board-minutes-2024-q2.md"
+      ],
+      "reasoning": "The median total cash compensation across the company is estimated to be around $179.2K. Since the Engineering department makes up 41% of the total employees, and we can assume their compensation is similarly distributed, approximately half of the 38 Engineering employees (19) have total cash compensation above the company-wide median."
+    }
+  ]
+}

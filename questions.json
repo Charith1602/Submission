@@ -1,0 +1,204 @@
+{
+  "questions": [
+    {
+      "id": "Q001",
+      "question": "What is Butterbot AI Research's company tagline?"
+    },
+    {
+      "id": "Q002",
+      "question": "Who are the two co-founders of Butterbot AI Research?"
+    },
+    {
+      "id": "Q003",
+      "question": "When was Butterbot AI Research founded (exact date)?"
+    },
+    {
+      "id": "Q004",
+      "question": "What is the name of Butterbot's first commercial product?"
+    },
+    {
+      "id": "Q005",
+      "question": "How many employees does Butterbot have as of Q4 2024?"
+    },
+    {
+      "id": "Q006",
+      "question": "Who is Butterbot's Chief Technology Officer?"
+    },
+    {
+      "id": "Q007",
+      "question": "What was the Series B funding round total amount?"
+    },
+    {
+      "id": "Q008",
+      "question": "What is the title of Butterbot's most-cited research paper?"
+    },
+    {
+      "id": "Q009",
+      "question": "Which university did Dr. Elena Vasquez work at before joining Butterbot?"
+    },
+    {
+      "id": "Q010",
+      "question": "How many days of PTO do Butterbot employees get after 3 years of employment?"
+    },
+    {
+      "id": "Q011",
+      "question": "What ML framework does Butterbot primarily use for their systems?"
+    },
+    {
+      "id": "Q012",
+      "question": "What is the full name of Project ATLAS?"
+    },
+    {
+      "id": "Q013",
+      "question": "List all five of Butterbot's commercial products and their purposes."
+    },
+    {
+      "id": "Q014",
+      "question": "How much total funding has Butterbot raised across all rounds (Seed, Series A, Series B)?"
+    },
+    {
+      "id": "Q015",
+      "question": "List all members of Butterbot's executive leadership team and their titles."
+    },
+    {
+      "id": "Q016",
+      "question": "Which investors participated in multiple funding rounds, and in which rounds?"
+    },
+    {
+      "id": "Q017",
+      "question": "What are the five research projects at Butterbot and which commercial product does each one power?"
+    },
+    {
+      "id": "Q018",
+      "question": "What were Butterbot's ARR (Annual Recurring Revenue) figures for Q2 2023, Q4 2023, and Q2 2024?"
+    },
+    {
+      "id": "Q019",
+      "question": "What are Butterbot's five core company values?"
+    },
+    {
+      "id": "Q020",
+      "question": "Which company did Sarah Kowalski work at before joining Butterbot, and when did she join?"
+    },
+    {
+      "id": "Q021",
+      "question": "What is the CVE number for the PyTorch vulnerability that affects Butterbot's systems, and which versions are affected?"
+    },
+    {
+      "id": "Q022",
+      "question": "What performance improvement does ATLAS achieve over baseline transformers in terms of throughput?"
+    },
+    {
+      "id": "Q023",
+      "question": "What academic paper inspired the CASCADE project's architecture, and what is that paper's arXiv ID?"
+    },
+    {
+      "id": "Q024",
+      "question": "What is the executive bonus structure (percentage of base salary) for C-level executives at Butterbot?"
+    },
+    {
+      "id": "Q025",
+      "question": "Calculate the exact date the 'Adaptive Context Window Management' patent was filed. The filing occurred 15 business days after the second Tuesday of March 2023. Verify this matches the date in the patent document."
+    },
+    {
+      "id": "Q026",
+      "question": "What is the total annual cash compensation (base + bonus) for all C-level executives who joined Butterbot in 2021? Show your calculation."
+    },
+    {
+      "id": "Q027",
+      "question": "Which research project had the largest budget overrun in 2023 in percentage terms, and what was the percentage?"
+    },
+    {
+      "id": "Q028",
+      "question": "When was ButterflowAPI actually launched for general availability? Resolve the conflict between the press release date and the email thread timing."
+    },
+    {
+      "id": "Q029",
+      "question": "Verify the calculation: DataForge beta was launched exactly 6 months after Series B closed. What dates validate this claim?"
+    },
+    {
+      "id": "Q030",
+      "question": "Did Butterbot meet its 2024 year-end employee hiring target announced in January 2024? Show the target, actual, and shortfall."
+    },
+    {
+      "id": "Q031",
+      "question": "What was Butterbot's revenue per employee in Q2 2024?"
+    },
+    {
+      "id": "Q032",
+      "question": "How long did it take from ATLAS project initiation to production readiness, and what was the exact production milestone date?"
+    },
+    {
+      "id": "Q033",
+      "question": "Trace the complete timeline of Project ATLAS from conception to commercial deployment. Include: start date, team leads, key milestones, patent filing, production readiness, and commercial launch."
+    },
+    {
+      "id": "Q034",
+      "question": "Analyze the relationship between research publications and funding events. List each funding round and what research or product milestones preceded it."
+    },
+    {
+      "id": "Q035",
+      "question": "Construct the leadership transition timeline for research projects. Which leaders led which projects, and when did transitions occur?"
+    },
+    {
+      "id": "Q036",
+      "question": "Map the complete intellectual property landscape: Which patents cover which products? Which research papers led to which patents? What is the patent filing strategy?"
+    },
+    {
+      "id": "Q037",
+      "question": "Analyze the Q4 2023 R&D budget overrun. What was the total overrun, which project caused it, and what were the business consequences?"
+    },
+    {
+      "id": "Q038",
+      "question": "Document the complete funding history with all key participants. For each round, list: amount, date, lead investor, participating investors, and board changes."
+    },
+    {
+      "id": "Q039",
+      "question": "Evaluate the claim that ATLAS provides '40% cost reduction.' Trace this claim through all documents and provide evidence for its validation."
+    },
+    {
+      "id": "Q040",
+      "question": "Synthesize the complete story of Butterbot's strategic pivot in 2022-2023. What was the original focus, what triggered the change, who drove it, and what concrete changes resulted?"
+    },
+    {
+      "id": "Q041",
+      "question": "What was the total amount raised in Butterbot AI Research's Series C funding round?"
+    },
+    {
+      "id": "Q042",
+      "question": "Who is Butterbot AI Research's Chief Financial Officer (CFO)?"
+    },
+    {
+      "id": "Q043",
+      "question": "How many citations does Butterbot's ATLAS research paper have on Google Scholar?"
+    },
+    {
+      "id": "Q044",
+      "question": "List at least three Fortune 500 companies that are confirmed customers of ButterflowAPI."
+    },
+    {
+      "id": "Q045",
+      "question": "On what date was Butterbot's 'Adaptive Context Window Management' patent granted by the USPTO?"
+    },
+    {
+      "id": "Q046",
+      "question": "How much pre-seed funding did Butterbot raise before their $3M Seed round in September 2021?"
+    },
+    {
+      "id": "Q047",
+      "question": "What is the total annual cash compensation for all employees in the Research department?"
+    },
+    {
+      "id": "Q048",
+      "question": "What is the average base salary for employees who joined after Series B (March 15, 2023)?"
+    },
+    {
+      "id": "Q049",
+      "question": "How many employees with 'Senior' in their title joined in 2022?"
+    },
+    {
+      "id": "Q050",
+      "question": "How many Engineering department employees have total cash compensation above the company-wide median compensation?"
+    }
+  ]
+}

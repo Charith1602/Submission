@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PyTorch - Wikipedia</title>
+</head>
+<body>
+
+<h1>PyTorch</h1>
+
+<p><b>PyTorch</b> is a machine learning library based on the Torch library, used for applications such as computer vision and natural language processing. It is primarily developed by Meta AI (formerly Facebook AI Research) and is free and open-source software released under the modified BSD license.</p>
+
+<h2>History</h2>
+
+<p>PyTorch was initially developed by Meta AI and is now part of the Linux Foundation. The project was announced in January 2017 and quickly gained adoption in the research community due to its dynamic computation graphs and Pythonic interface.</p>
+
+<p>PyTorch 1.0 was released in December 2018, introducing major improvements including production deployment capabilities through TorchScript. PyTorch 2.0, released in March 2023, introduced significant performance improvements through the torch.compile feature.</p>
+
+<h2>Features</h2>
+
+<h3>Dynamic Computational Graphs</h3>
+<p>Unlike some other frameworks that use static computational graphs, PyTorch uses dynamic computational graphs (also called define-by-run), which means the graph is built on-the-fly as operations are executed. This makes debugging easier and allows for more flexible model architectures.</p>
+
+<h3>Tensor Computation</h3>
+<p>PyTorch provides strong GPU acceleration for tensor computations. Tensors in PyTorch are similar to NumPy arrays but can run on GPUs for accelerated computing.</p>
+
+<h3>Automatic Differentiation</h3>
+<p>PyTorch's autograd system provides automatic differentiation for all operations on Tensors, making it easy to compute gradients for backpropagation.</p>
+
+<h3>Neural Network Module</h3>
+<p>The torch.nn module provides building blocks for creating neural networks, including layers, activation functions, and loss functions.</p>
+
+<h2>Ecosystem</h2>
+
+<h3>Libraries and Tools</h3>
+<ul>
+<li><b>TorchVision</b>: Computer vision library with datasets, models, and image transformations</li>
+<li><b>TorchText</b>: Natural language processing utilities</li>
+<li><b>TorchAudio</b>: Audio and signal processing</li>
+<li><b>TorchServe</b>: Model serving framework for production deployment</li>
+</ul>
+
+<h3>Integration with Other Tools</h3>
+<p>PyTorch integrates well with popular libraries:</p>
+<ul>
+<li><b>Hugging Face Transformers</b>: Provides PyTorch implementations of state-of-the-art language models</li>
+<li><b>PyTorch Lightning</b>: High-level interface that simplifies PyTorch code</li>
+<li><b>Ray</b>: Distributed computing framework compatible with PyTorch</li>
+</ul>
+
+<h2>Usage and Adoption</h2>
+
+<p>PyTorch has become one of the most popular deep learning frameworks, particularly in academic research. According to paper submissions at major AI conferences, PyTorch has overtaken TensorFlow as the most commonly used framework.</p>
+
+<p>Major organizations using PyTorch include:</p>
+<ul>
+<li>Meta (Facebook, Instagram, WhatsApp)</li>
+<li>Tesla (Autopilot)</li>
+<li>Uber (Pyro probabilistic programming)</li>
+<li>OpenAI (GPT models)</li>
+<li>Anthropic (Claude models)</li>
+<li>Numerous AI startups including Butterbot AI Research</li>
+</ul>
+
+<h2>Versions</h2>
+
+<table border="1">
+<tr><th>Version</th><th>Release Date</th><th>Key Features</th></tr>
+<tr><td>0.1</td><td>January 2017</td><td>Initial release</td></tr>
+<tr><td>1.0</td><td>December 2018</td><td>TorchScript, production deployment</td></tr>
+<tr><td>1.5</td><td>April 2020</td><td>C++ frontend improvements</td></tr>
+<tr><td>1.9</td><td>June 2021</td><td>TorchScript improvements</td></tr>
+<tr><td>2.0</td><td>March 2023</td><td>torch.compile, performance optimizations</td></tr>
+<tr><td>2.0.1</td><td>May 2023</td><td>Bug fixes and improvements</td></tr>
+</table>
+
+<h2>Security</h2>
+
+<p>Like other software, PyTorch has had security vulnerabilities reported over time. Users are encouraged to keep their installations up to date. The PyTorch team maintains a security advisory page and releases patches for critical vulnerabilities.</p>
+
+<p>Notable security issues include vulnerabilities in specific versions that could allow arbitrary code execution if untrusted models are loaded. Version 2.0.1 and later include patches for several such vulnerabilities.</p>
+
+<h2>Comparison with TensorFlow</h2>
+
+<p>PyTorch and TensorFlow are the two most popular deep learning frameworks:</p>
+
+<ul>
+<li><b>Dynamic vs Static Graphs</b>: PyTorch uses dynamic graphs by default, while TensorFlow historically used static graphs (though TensorFlow 2.0+ supports eager execution)</li>
+<li><b>Research vs Production</b>: PyTorch has been favored in research, while TensorFlow was traditionally stronger for production deployment (though this gap has narrowed)</li>
+<li><b>API Design</b>: PyTorch is generally considered more Pythonic and intuitive</li>
+<li><b>Community</b>: Both have large, active communities</li>
+</ul>
+
+<h2>See also</h2>
+<ul>
+<li>TensorFlow</li>
+<li>Deep learning</li>
+<li>Machine learning</li>
+<li>Artificial neural network</li>
+<li>Comparison of deep learning software</li>
+</ul>
+
+<h2>References</h2>
+<ol>
+<li>PyTorch GitHub repository. Retrieved November 13, 2024.</li>
+<li>"PyTorch 2.0 Release Blog Post". PyTorch Blog. March 2023.</li>
+<li>"PyTorch Governance". PyTorch Foundation.</li>
+</ol>
+
+<h2>External links</h2>
+<ul>
+<li><a href="https://pytorch.org">Official website</a></li>
+<li><a href="https://github.com/pytorch/pytorch">GitHub repository</a></li>
+<li><a href="https://pytorch.org/docs">Documentation</a></li>
+</ul>
+
+<p><i>This page was last edited on 13 November 2024, at 19:15 (UTC).</i></p>
+
+</body>
+</html>

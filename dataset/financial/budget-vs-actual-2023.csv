@@ -1,0 +1,36 @@
+Project,Budget 2023,Actual 2023,Variance,Variance %,Notes
+ATLAS,$8000000,$8100000,$100000,1.25%,Slight overrun due to production readiness sprint
+BRIDGE,$5000000,$7200000,$2200000,44.00%,Significant overrun - DataForge complexity exceeded estimates
+CASCADE,$4000000,$4000000,$0,0.00%,On budget - Dr. Okonkwo managed resources well
+NEXUS,$3000000,$3100000,$100000,3.33%,Minor overrun - leadership transition costs
+PRISM,$2000000,$2000000,$0,0.00%,On budget - mature project with stable scope
+Total R&D,$22000000,$24400000,$2400000,10.91%,Overall R&D overrun primarily driven by BRIDGE
+Go-to-Market,$11750000,$11200000,-$550000,-4.68%,Under budget - sales hiring slower than planned
+Operations,$7050000,$6800000,-$250000,-3.55%,Infrastructure costs lower than expected
+Total Company,$40800000,$42400000,$1600000,3.92%,Overall modest overrun - well within acceptable range
+
+Quarterly Breakdown - R&D Spending,,,,,,
+Project,Q1 2023,Q2 2023,Q3 2023,Q4 2023,Total 2023,
+ATLAS,$1800000,$2100000,$2200000,$2000000,$8100000,
+BRIDGE,$1200000,$1500000,$2000000,$2500000,$7200000,Q4 spike drove overrun
+CASCADE,$900000,$1000000,$1050000,$1050000,$4000000,
+NEXUS,$600000,$800000,$850000,$850000,$3100000,
+PRISM,$450000,$500000,$525000,$525000,$2000000,
+Total,$4950000,$5900000,$6625000,$6925000,$24400000,
+
+Funding Source Allocations,,,,,,
+Project,Seed,Series A,Series B,Total Funding,
+ATLAS,$500000,$3000000,$4600000,$8100000,
+BRIDGE,$0,$2000000,$5200000,$7200000,Fully funded by Series A & B
+CASCADE,$0,$1500000,$2500000,$4000000,
+NEXUS,$800000,$1200000,$1100000,$3100000,
+PRISM,$300000,$800000,$900000,$2000000,
+Non-Project R&D,$400000,$1500000,$2200000,$4100000,
+Total R&D,$2000000,$10000000,$16500000,$28500000,Note: Series B allocated $28.2M to R&D but $16.5M was for projects shown
+
+Notes:
+1. Series B total was $47M closed in Q1 2023
+2. Vertex AI Capital led Series B and provided majority of BRIDGE funding through their allocation
+3. BRIDGE overrun was reported to board in Q4 2023 as primary driver of R&D budget variance
+4. Q4 2023 saw R&D expenses exceed budget by $2.3M (reported in quarterly financials)
+5. Budget variance analysis presented to board showed BRIDGE as largest contributor to overrun

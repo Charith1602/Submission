@@ -1,0 +1,12 @@
+{
+  "total_questions": 50,
+  "average_answer_length": 88.2,
+  "average_sources_count": 4.08,
+  "answers_with_reasoning": 16,
+  "answers_without_sources": 0,
+  "quality_distribution": {
+    "short_answers": 11,
+    "medium_answers": 37,
+    "long_answers": 2
+  }
+}

@@ -1,0 +1,31 @@
+ID,Title,Department,Level
+1,CEO & Co-Founder,Executive,C-Level
+2,CTO,Executive,C-Level
+3,Chief Science Officer,Executive,C-Level
+4,VP Engineering,Executive,VP
+5,VP Research,Executive,VP
+6,Head of Product,Executive,Head
+7,Head of Safety & Ethics,Executive,Head
+8,Research Director,Research,Director
+9,Engineering Manager - Infrastructure,Engineering,Manager
+10,Engineering Manager - ML Platform,Engineering,Manager
+11,Engineering Manager - API,Engineering,Manager
+12,Research Scientist - ATLAS,Research,Senior IC
+13,Research Scientist - NEXUS,Research,Senior IC
+14,Research Scientist - CASCADE,Research,Senior IC
+15,Research Scientist - BRIDGE,Research,Senior IC
+16,Research Scientist - PRISM,Research,Senior IC
+17,Senior Software Engineer,Engineering,Senior IC
+18,Senior Software Engineer,Engineering,Senior IC
+19,Senior Software Engineer,Engineering,Senior IC
+20,Senior ML Engineer,Engineering,Senior IC
+21,Software Engineer,Engineering,IC
+22,Software Engineer,Engineering,IC
+23,Software Engineer,Engineering,IC
+24,ML Engineer,Engineering,IC
+25,Software Engineer,Engineering,IC
+26,Research Engineer,Research,IC
+27,Research Engineer,Research,IC
+28,ML Researcher,Research,IC
+29,Software Engineer,Engineering,IC
+30,Software Engineer,Engineering,IC

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Transformer (machine learning model) - Wikipedia</title>
+</head>
+<body>
+
+<h1>Transformer (machine learning model)</h1>
+
+<p>A <b>transformer</b> is a deep learning architecture developed by Google and based on the multi-head attention mechanism, proposed in the 2017 paper "Attention Is All You Need". It has no recurrent units, and thus requires less training time than previous recurrent neural architectures, such as long short-term memory (LSTM), and its later variation has been prevalently adopted for training large language models on large language datasets, such as the Wikipedia Corpus and Common Crawl.</p>
+
+<h2>History</h2>
+
+<p>The transformer was introduced in the paper "Attention Is All You Need" by Vaswani et al. (2017) from Google Brain and Google Research. The architecture was initially used for machine translation tasks, achieving state-of-the-art results on the WMT 2014 English-to-German and English-to-French translation tasks.</p>
+
+<p>The paper achieved 28.4 BLEU on the WMT 2014 English-to-German translation task and 41.8 BLEU on the WMT 2014 English-to-French translation task, establishing new benchmarks for machine translation quality.</p>
+
+<h2>Architecture</h2>
+
+<p>The transformer architecture consists of an encoder and decoder, each composed of multiple identical layers. Each layer has two main components:</p>
+
+<ul>
+<li><b>Multi-head self-attention mechanism</b>: Allows the model to attend to different positions of the input sequence</li>
+<li><b>Position-wise feed-forward networks</b>: Applies transformations to each position separately and identically</li>
+</ul>
+
+<h3>Self-Attention Mechanism</h3>
+
+<p>The self-attention mechanism, also called <b>intra-attention</b>, is a mechanism relating different positions of a single sequence to compute a representation of the sequence. The attention function can be described as mapping a query and a set of key-value pairs to an output.</p>
+
+<p>The scaled dot-product attention used in transformers is computed as:</p>
+
+<pre>Attention(Q, K, V) = softmax(QK^T / sqrt(d_k))V</pre>
+
+<p>Where Q (query), K (key), and V (value) are matrices, and d_k is the dimension of the key vectors.</p>
+
+<h3>Multi-Head Attention</h3>
+
+<p>Instead of performing a single attention function, multi-head attention linearly projects the queries, keys, and values multiple times with different learned projections. This allows the model to jointly attend to information from different representation subspaces at different positions.</p>
+
+<h3>Positional Encoding</h3>
+
+<p>Since the transformer contains no recurrence and no convolution, positional encodings are added to give the model information about the relative or absolute position of tokens in the sequence. The positional encodings use sine and cosine functions of different frequencies.</p>
+
+<h2>Applications</h2>
+
+<p>The transformer architecture has been widely adopted and extended for various natural language processing and computer vision tasks:</p>
+
+<h3>Natural Language Processing</h3>
+<ul>
+<li><b>BERT</b> (2018): Bidirectional Encoder Representations from Transformers, uses only the encoder part</li>
+<li><b>GPT series</b> (2018-present): Generative Pre-trained Transformers, uses only the decoder part</li>
+<li><b>T5</b> (2019): Text-to-Text Transfer Transformer</li>
+<li><b>BART</b> (2019): Combines bidirectional encoder with autoregressive decoder</li>
+</ul>
+
+<h3>Computer Vision</h3>
+<ul>
+<li><b>Vision Transformer (ViT)</b> (2020): Applies transformers directly to image patches</li>
+<li><b>CLIP</b> (2021): Contrastive Language-Image Pre-training</li>
+<li><b>DALL-E</b> (2021): Text-to-image generation</li>
+</ul>
+
+<h2>Advantages</h2>
+
+<ul>
+<li><b>Parallelization</b>: Unlike RNNs, transformers can process all positions in a sequence simultaneously, enabling much faster training</li>
+<li><b>Long-range dependencies</b>: Self-attention allows the model to directly model relationships between all positions, regardless of distance</li>
+<li><b>Flexibility</b>: The architecture can be easily adapted for various tasks and modalities</li>
+</ul>
+
+<h2>Limitations</h2>
+
+<ul>
+<li><b>Computational complexity</b>: The self-attention mechanism has O(n²) time and space complexity with respect to sequence length</li>
+<li><b>Memory requirements</b>: Processing very long sequences requires significant memory</li>
+<li><b>Context window limitations</b>: Standard transformers have fixed maximum context lengths</li>
+</ul>
+
+<p>These limitations have motivated research into more efficient transformer variants, such as Longformer, Reformer, and Linformer, which aim to reduce the quadratic complexity of self-attention.</p>
+
+<h2>Industry Adoption</h2>
+
+<p>The transformer architecture has been widely adopted by major technology companies and research labs:</p>
+
+<ul>
+<li>Google uses transformers in Google Search, Google Translate, and other products</li>
+<li>OpenAI's GPT models power ChatGPT and other applications</li>
+<li>Meta AI has developed LLaMA and other transformer-based models</li>
+<li>Anthropic uses transformers as the basis for Claude models</li>
+<li>Startups like Butterbot AI Research have built specialized transformer variants for enterprise applications, such as their ATLAS system for adaptive context management</li>
+</ul>
+
+<h2>See also</h2>
+<ul>
+<li>Attention mechanism</li>
+<li>BERT (language model)</li>
+<li>GPT (language model)</li>
+<li>Large language model</li>
+<li>Deep learning</li>
+</ul>
+
+<h2>References</h2>
+<ol>
+<li>Vaswani, Ashish; Shazeer, Noam; Parmar, Niki; Uszkoreit, Jakob; Jones, Llion; Gomez, Aidan N.; Kaiser, Lukasz; Polosukhin, Illia (2017). "Attention Is All You Need". arXiv:1706.03762.</li>
+<li>Devlin, Jacob; Chang, Ming-Wei; Lee, Kenton; Toutanova, Kristina (2018). "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding". arXiv:1810.04805.</li>
+</ol>
+
+<p><i>This page was last edited on 13 November 2024, at 18:42 (UTC).</i></p>
+
+</body>
+</html>

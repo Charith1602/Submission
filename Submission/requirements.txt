@@ -1,0 +1,11 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pypdf
+beautifulsoup4
+pandas
+openai
+python-dotenv
+anthropic
+markdown

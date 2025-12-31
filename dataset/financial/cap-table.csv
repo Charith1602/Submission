@@ -1,0 +1,47 @@
+Investor,Round,Investment Date,Amount Invested,Ownership %,Shares,Lead Investor,Board Seat
+Common Stock Pool,Founding,2021-01-15,$0,60.0%,60000000,N/A,No
+Cascade Ventures,Seed,2021-09-15,$3000000,12.0%,12000000,Yes,Yes (David Liu)
+Angel Group 1,Seed,2021-09-15,$500000,2.0%,2000000,No,No
+Vertex AI Capital,Series A,2022-06-22,$12000000,15.5%,10500000,Yes,Yes (Jennifer Park)
+Cascade Ventures,Series A,2022-06-22,$4000000,1.5%,1050000,No,No (David Liu existing)
+Other Series A,Series A,2022-06-22,$2000000,1.0%,700000,No,No
+Vertex AI Capital,Series B Initial,2023-03-15,$30000000,8.2%,6850000,Yes,Yes (Jennifer Park existing)
+Cascade Ventures,Series B Initial,2023-03-15,$8000000,2.2%,1830000,No,No (David Liu existing)
+New Investor Group,Series B Initial,2023-03-15,$7000000,1.9%,1600000,No,No
+Vertex AI Capital,Series B Follow-on,2023-06-15,$1500000,0.4%,330000,No,No (Jennifer Park existing)
+Other Investors,Series B Follow-on,2023-06-15,$500000,0.1%,110000,No,No
+
+Total Invested,,,68000000,,,
+Outstanding Shares,,,96970000,,,
+Fully Diluted,,,100000000 (with option pool),,,
+
+Option Pool,Reserved,,10.0%,10000000,,
+Common (Founders + Employees),After dilution,,50.0%,50000000,,
+
+Founder Breakdown,,,,,,,
+Marcus Chen,Founder Stock,2021-01-15,,25.0%,25000000,N/A,Yes
+Amara Okonkwo,Founder Stock,2021-01-15,,15.0%,15000000,N/A,No
+Early Employee Pool,Granted 2021-2022,,10.0%,10000000,N/A,No
+
+Key Investors Total Ownership,,,,,,,
+Vertex AI Capital,Multiple rounds,,"$43,500,000",24.1%,17680000,Series A & B Lead,Jennifer Park
+Cascade Ventures,Multiple rounds,,"$15,000,000",15.7%,14880000,Seed Lead,David Liu
+
+Notes:
+1. Series B total was $47M = $45M initial close (March 15) + $2M follow-on (June 15)
+2. Vertex AI Capital led both Series A and Series B
+3. Cascade Ventures participated in all rounds (Seed, A, B)
+4. Option pool provides equity for employee compensation
+5. Fully diluted assumes all options exercised
+6. Board composition: 2 founders (Chen, Okonkwo), 2 investors (Park, Liu), 1 independent (Thompson)
+
+Valuation History:
+- Seed (Sept 2021): $21M post-money
+- Series A (June 2022): $95M post-money
+- Series B (March 2023): $250M post-money
+- Current (implied, June 2024): ~$350M based on ARR multiples
+
+Series C Planning (Q4 2024):
+- Target raise: $80-100M
+- Target valuation: $400-500M post-money
+- Expected new investor ownership: 16-20%

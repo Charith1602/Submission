@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html><head><title>PyTorch 2.0.1 Security Vulnerability - Stack Overflow</title></head><body>
+<h1>Security vulnerability in PyTorch 2.0.1 - should I upgrade?</h1>
+
+<p><b>Asked by</b> dev_mike | <b>Jun 15, 2024</b> | 234 views</p>
+
+<div class="question">
+<p>I'm running PyTorch 2.0.1 in production and just saw a security advisory about a vulnerability (CVE-2024-31580) that affects model loading. Should I upgrade immediately or is the risk low if I only load trusted models?</p>
+
+<p>Our setup:</p>
+<ul>
+<li>PyTorch 2.0.1</li>
+<li>Production inference server</li>
+<li>Only loading our own trained models (not user-uploaded)</li>
+<li>Running behind firewall</li>
+</ul>
+
+<p>What's the actual risk here?</p>
+</div>
+
+<div class="answer accepted">
+<p><b>Answered by</b> security_expert_99 | <b>Jun 15, 2024</b> | ✓ Accepted</p>
+
+<p>Yes, you should upgrade. CVE-2024-31580 affects PyTorch 2.0.0 through 2.0.1 and allows arbitrary code execution when loading malicious model files.</p>
+
+<p><b>Risk Assessment:</b></p>
+<ul>
+<li><b>High</b> if you load any models from untrusted sources</li>
+<li><b>Medium</b> if you only load your own models but they're stored in shared/network locations</li>
+<li><b>Low</b> if models are only from completely controlled sources</li>
+</ul>
+
+<p>However, given the severity (RCE), I'd recommend upgrading regardless. PyTorch 2.0.2+ includes the fix.</p>
+
+<pre><code>pip install --upgrade torch>=2.0.2</code></pre>
+
+<p>Test thoroughly after upgrading as there may be minor API changes.</p>
+
+<p><b>Alternative:</b> If you absolutely can't upgrade immediately, ensure:</p>
+<ol>
+<li>Model files are read-only</li>
+<li>Models are integrity-checked (hash verification)</li>
+<li>Server runs with minimal privileges</li>
+<li>Network access is restricted</li>
+</ol>
+
+<p>But seriously, just upgrade. The fix is well-tested and the vulnerability is serious.</p>
+
+<p><i>References:</i></p>
+<ul>
+<li><a href="#">PyTorch Security Advisory GHSA-47fc-vmwq-366v</a></li>
+<li><a href="#">CVE-2024-31580 Details</a></li>
+</ul>
+</div>
+
+<div class="answer">
+<p><b>Answered by</b> ml_engineer_42 | <b>Jun 15, 2024</b></p>
+
+<p>Just upgraded our production systems from 2.0.1 to 2.1.0 last week for this exact reason. The upgrade was smooth - no issues in our testing or production rollout.</p>
+
+<p>We're running similar setup (inference only, trusted models) but decided not to risk it. The CVE allows RCE which is worst-case scenario.</p>
+
+<p>One thing to watch: if you're using custom CUDA kernels or specific optimizations, test those carefully. Otherwise, 2.0.2 or 2.1.x are drop-in replacements for 2.0.1.</p>
+</div>
+
+<div class="answer">
+<p><b>Answered by</b> cloud_architect | <b>Jun 16, 2024</b></p>
+
+<p>We delayed upgrading and got flagged by our security audit. Auditors don't care about "only trusted models" - they see unpatched CVE and mark it high priority.</p>
+
+<p>From compliance perspective alone, patch it. Took us 2 hours to upgrade and redeploy. Worth it to avoid the audit headache.</p>
+</div>
+
+<div class="comments">
+<p><b>Comment by</b> dev_mike | <b>Jun 16, 2024</b></p>
+<p>Thanks all. Upgraded to 2.1.0 today. Smooth upgrade, no issues. Should have done this sooner!</p>
+</div>
+
+<div class="tags">
+<p><b>Tags:</b> pytorch, security, cve, vulnerability, pytorch-2.0, machine-learning</p>
+</div>
+
+<p><i>© 2024 Stack Overflow</i></p>
+</body></html>
